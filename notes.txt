@@ -1,5 +1,3 @@
 Title: Git Practice
 
 Hi, my name is Srajal Singh S. Sawner and I have created this file to learn git. I work at tcs.
-
-Bad change
