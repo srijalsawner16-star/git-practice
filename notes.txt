@@ -1,3 +1,3 @@
 Title: Git Practice
 
-Hi, my name is Srajal Sawner and I have created this file to learn git. I work at tcs.
+Hi, my name is Srajal S. Sawner and I have created this file to learn git. I work at tcs.
